@@ -45,7 +45,7 @@ They're standing at the sink, guessing, and may feel awkward asking a basic ques
 
 ## Script 2: Text messages (15 to 20 seconds)
 
-> **Friend:** bought a glycolic acid AND a retinol 😌
+> **Friend:** bought a glycolic acid AND a retinol 
 >
 > **You:** nice. using them when?
 >
